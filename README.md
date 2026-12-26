@@ -1,11 +1,13 @@
-# CDL Pre-trip Trainer — Kokoro
+# CDL Pre-trip Trainer - Kokoro
 
-Separate project based on Version 0.41. The original cdl-pretrip repository is unchanged.
+Version 0.42 is based on Version 0.41. The original cdl-pretrip repository is unchanged.
 
-## Status
+## Trainer
 
-Narration generation and validation are in progress. No trainer release is included yet. Preserve the approved inspection scope. Verify both voices, every inspection photograph and slideshow position, embedded assets, and photo redistribution rights before release.
+Open `index.html` or use the GitHub Pages deployment. The trainer includes embedded photographs and Kokoro narration with male and female voice options. Scripts are fixed to match their recordings. Inspection progress is stored in the browser.
 
 ## GitHub Pages
 
-The intended entry point is index.html. Pages configuration will be added after validation.
+The Pages workflow stages `index.html` and deploys it when changes are pushed to `main`. In repository Settings → Pages, select GitHub Actions as the source if it has not already been selected.
+
+The notebook and narration archive are included for reference. Review the trainer's photo source and inspection notes when using it for study.
