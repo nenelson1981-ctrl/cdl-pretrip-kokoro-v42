@@ -24,7 +24,7 @@ jobs:
         run: |
           test -s index.html
           mkdir -p site
-          cp index.html site/index.html
+          node dashboard-build.cjs index.html site/index.html
           touch site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
