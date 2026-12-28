@@ -25,6 +25,7 @@ jobs:
           test -s index.html
           mkdir -p site
           node dashboard-build.cjs index.html site/index.html
+          node voice-update.cjs site/index.html
           touch site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
